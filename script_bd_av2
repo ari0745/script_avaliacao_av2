@@ -307,10 +307,20 @@ SELECT * FROM tag;
 
 -- 4. Testar tabela jornalista
 SELECT * FROM jornalista;
-    nome.
+    nomeon on jornalista,
     email
     
-from jornalista jor, 
+from 
+    jornalista jor, 
+    usuario us
+
+inner join 
+    usuario us,
+    jornalista jor,
+jornalista + on us.id_usuario = +.fk_usuario
+jornalista jor on jor.id_jornalista = disc.fk_usuario;
+
+    
 
 
 
