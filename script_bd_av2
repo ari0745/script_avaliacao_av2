@@ -306,19 +306,15 @@ SELECT * FROM categoria;
 SELECT * FROM tag;
 
 -- 4. Testar tabela jornalista
-SELECT * FROM jornalista;
-    nomeon on jornalista,
-    email
+SELECT 
+    us.nome as jornalista,
+    us.email
     
-from 
-    jornalista jor, 
-    usuario us
+from jornalista as jor, 
 
-inner join 
-    usuario us,
-    jornalista jor,
-jornalista + on us.id_usuario = +.fk_usuario
-jornalista jor on jor.id_jornalista = disc.fk_usuario;
+inner join usuario as us,
+ on jor.fk_usuario = us.id_usuario;
+ jornalista jor on jor.id_jornalista = disc.fk_jornalista; order by
 
     
 
