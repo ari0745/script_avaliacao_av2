@@ -306,20 +306,8 @@ SELECT * FROM categoria;
 SELECT * FROM tag;
 
 -- 4. Testar tabela jornalista
-SELECT 
-    us.nome as jornalista,
-    us.email
-    
-from jornalista as jor, 
-
-inner join usuario as us,
- on jor.fk_usuario = us.id_usuario;
- jornalista jor on jor.id_jornalista = disc.fk_jornalista; order by
-
-    
-
-
-
+SELECT * FROM jornalista
+   
 -- 5. Testar tabela noticia
 SELECT * FROM noticia;
 
@@ -337,3 +325,20 @@ SELECT * FROM comentario;
 
 -- 10. Testar tabela noticia_tag
 SELECT * FROM noticia_tag;
+
+
+-- Questão 1)
+SELECT 
+  us.nome as jor,
+  us.email
+    
+from jornalista as jor
+
+inner join
+      usuario as us
+
+ on jor.fk_usuario = us.id_usuario;
+
+
+
+    
