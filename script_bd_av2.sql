@@ -330,15 +330,28 @@ SELECT * FROM noticia_tag;
 -- Questão 1)
 SELECT 
   us.nome as jor,
-  us.email
-    
+  us.email    
 from jornalista as jor
-
 inner join
-      usuario as us
-
+    usuario as us
  on jor.fk_usuario = us.id_usuario;
 
+--Quetão 2)
+select
+    c.nome_categoria,
+    c.slug 
+from categoria c 
+limit 4;
 
+--Questão 3)
+select
+    u.nome,
+    j.registro_profissional,
+    j.especialidade
 
-    
+from jornalista j
+inner join usuario u 
+
+on j.fk_usuario = u.id_usuario
+
+order by j.registro_profissional desc;
