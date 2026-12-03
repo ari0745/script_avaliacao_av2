@@ -384,3 +384,13 @@ inner join usuario u
 where n.status <> 'PUBLICADA'
 order by n.titulo ASC;
 
+--Questão 7)
+select
+  n.titulo,
+  m.tipo_midia,
+  m.legenda
+from noticia n
+inner join midia_noticia m
+  on n.id_noticia = m.fk_noticia
+where m.tipo_midia <> 'IMAGEM'
+order by m.tipo_midia ASC;
