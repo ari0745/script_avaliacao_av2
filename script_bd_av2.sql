@@ -355,3 +355,17 @@ inner join usuario u
 on j.fk_usuario = u.id_usuario
 
 order by j.registro_profissional desc;
+
+select
+  n.titulo,
+  c.nome_categoria,
+  u.nome as nome_jornalista
+from noticia n
+inner join categoria c
+  on n.fk_categoria = c.id_categoria
+inner join jornalista j
+  on n.fk_jornalista = j.id_jornalista
+inner join usuario u
+  on j.fk_usuario = u.id_usuario
+where c.nome_categoria = 'Tecnologia'
+order by n.titulo ASC;
